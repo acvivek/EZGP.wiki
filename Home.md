@@ -1,6 +1,6 @@
 Welcome to the EZGP wiki!
 
-EZ PAINT OVERVIEW
+**EZ PAINT OVERVIEW**
 
 EZ paint is an easy to use versatile graphics package.It works in two modes the drawing mode which can be used to create simple or elaborate drawings ,color them and store them as files.The other mode of operation is the demo mode which shows images in motion.Use Ctrl + d to switch from Drawing Mode to demo mode.
 
